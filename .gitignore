@@ -1,0 +1,47 @@
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.tools/
+
+# Go
+bin/
+coverage.out
+*.test
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+apps/dashboard/dist/
+apps/dashboard/coverage/
+
+# Docker and generated runtime data
+docker-data/
+tmp/
+logs/
+
+# AI model artifacts generated during training
+apps/ai-service/saved_models/*
+!apps/ai-service/saved_models/.gitkeep
